@@ -1,0 +1,8 @@
+reportlab
+streamlit
+python-docx
+PyPDF2
+requests
+python-dotenv
+openai
+pdfplumber
